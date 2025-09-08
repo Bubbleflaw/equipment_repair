@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: Demo
+  datasource:
+    driver-class-name: com.mysql.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/equipment_repair?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=UTC
+    username: root
+    password: 123456
+
+server:
+  port: 8081
+
+
+name: 柒柒
+cat:
+  name: 玖玖
+  age: 2
+logging:
+  level:
+    com.oamic.xiaomi.springboot_demo.SpringbootDemoApplication: debug
+
